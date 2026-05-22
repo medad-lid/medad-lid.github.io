@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مِـداد</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=Tajawal:wght@300;400;500;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="M1.png" type="M1.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo-area">
+      <img src="M1.png" alt="MEDAD Logo" style="width:62px;height:62px;object-fit:contain;">
+      <div class="logo-text">
+        <div class="name">مِــداد</div>
+        <div class="sub">خدمات تصميم و برمجة مواقع</div>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#services">الخدمات</a></li>
+      <li><a href="#portfolio">أعمالنا</a></li>
+      <li><a href="#process">كيف نعمل</a></li>
+      <li><a href="#packages">الباقات</a></li>
+      <li><a href="#contact">تواصل</a></li>
+    </ul>
+    <a href="#packages" class="nav-cta">اطلب الآن</a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu" style="display:none;position:fixed;top:70px;left:0;right:0;background:rgba(13,43,69,0.98);z-index:999;padding:20px 5%;border-bottom:1px solid rgba(31,138,143,0.2)">
+  <ul style="list-style:none;display:flex;flex-direction:column;gap:16px">
+    <li><a href="#services" onclick="closeMobileMenu()" style="color:rgba(255,255,255,0.8);text-decoration:none;font-size:16px;font-weight:500">الخدمات</a></li>
+    <li><a href="#portfolio" onclick="closeMobileMenu()" style="color:rgba(255,255,255,0.8);text-decoration:none;font-size:16px;font-weight:500">أعمالنا</a></li>
+    <li><a href="#process" onclick="closeMobileMenu()" style="color:rgba(255,255,255,0.8);text-decoration:none;font-size:16px;font-weight:500">كيف نعمل</a></li>
+    <li><a href="#packages" onclick="closeMobileMenu()" style="color:rgba(255,255,255,0.8);text-decoration:none;font-size:16px;font-weight:500">الباقات</a></li>
+    <li><a href="#contact" onclick="closeMobileMenu()" style="color:rgba(255,255,255,0.8);text-decoration:none;font-size:16px;font-weight:500">تواصل</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="grid-bg"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-text fade-up">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        متاح للمشاريع الجديدة
+      </div>
+      <h1>نبني مواقع <span>تصنع فرقاً</span> حقيقياً</h1>
+      <p class="hero-desc">في مِداد، نجمع بين قوة الكود والجمال البصري لنصنع لك تجربة رقمية تُبهر عملاءك وتحقق أهدافك التجارية.</p>
+      <div class="hero-btns">
+        <a href="#packages" class="btn-primary">ابدأ مشروعك الآن</a>
+        <a href="#portfolio" class="btn-secondary">شاهد أعمالنا</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num en">+120</div>
+          <div class="stat-label">مشروع منجز</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num en">98%</div>
+          <div class="stat-label">رضا العملاء</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num en">5+</div>
+          <div class="stat-label">سنوات خبرة</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="float-card float-1">
+        <div class="float-icon">🚀</div>
+        <div class="float-label">تسليم سريع</div>
+        <div class="float-val en">7-14 يوم</div>
+      </div>
+      <div class="phone-mockup">
+        <div class="phone-screen">
+          <div class="phone-bar">
+            <div class="phone-bar-dot"></div>
+            <span>medad.sa</span>
+          </div>
+          <div class="phone-card">
+            <div class="phone-card-title">إجمالي المبيعات</div>
+            <div class="phone-card-num">24,890</div>
+            <div class="phone-card-sub">ريال سعودي — هذا الشهر</div>
+            <div class="phone-progress"><div class="phone-progress-fill"></div></div>
+          </div>
+          <div class="phone-card">
+            <div class="phone-card-title">المشاريع النشطة</div>
+            <div class="phone-card-num">12</div>
+            <div class="phone-card-sub">مشروع قيد التنفيذ</div>
+            <div class="phone-tags">
+              <span class="phone-tag">تصميم</span>
+              <span class="phone-tag">تطوير</span>
+              <span class="phone-tag">SEO</span>
+            </div>
+          </div>
+          <div class="phone-card">
+            <div class="phone-card-title">العملاء الجدد</div>
+            <div class="phone-card-num">+8</div>
+            <div class="phone-card-sub">هذا الأسبوع</div>
+          </div>
+        </div>
+      </div>
+      <div class="float-card float-2">
+        <div class="float-icon">✅</div>
+        <div class="float-label">تم التسليم</div>
+        <div class="float-val">موقع جديد!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <div class="fade-up">
+      <div class="section-label">خدماتنا</div>
+      <h2 class="section-title">كل ما تحتاجه <br>تحت سقف واحد</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-icon">✨</div>
+        <div class="service-title">تصميم الجرافيك</div>
+        <div class="service-desc">تصميم شعارات، إعلانات، لوقوات، وهويات بصرية متكاملة بلمسة إبداعية فريدة.</div>
+        <div class="service-price">
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🎨</div>
+        <div class="service-title">تصميم المواقع</div>
+        <div class="service-desc">تصاميم حديثة وجذابة تعكس هوية علامتك التجارية وتترك انطباعاً لا يُنسى.</div>
+        <div class="service-price">
+          
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">⚙️</div>
+        <div class="service-title">برمجة المواقع</div>
+        <div class="service-desc">حلول برمجية متكاملة وسريعة الأداء باستخدام أحدث التقنيات والأطر البرمجية.</div>
+        <div class="service-price">
+          
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🛒</div>
+        <div class="service-title">المتاجر الإلكترونية</div>
+        <div class="service-desc">متاجر احترافية مع نظام دفع آمن وإدارة مخزون ولوحة تحكم سهلة الاستخدام.</div>
+        <div class="service-price">
+
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">📱</div>
+        <div class="service-title">تطبيقات الجوال</div>
+        <div class="service-desc">تطبيقات iOS وAndroid بتجربة مستخدم سلسة وأداء عالٍ يناسب احتياجاتك.</div>
+        <div class="service-price">
+          
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🔍</div>
+        <div class="service-title">تحسين SEO</div>
+        <div class="service-desc">نرفع موقعك لأعلى نتائج البحث لتحصل على المزيد من الزوار والعملاء المحتملين.</div>
+        <div class="service-price">
+          
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🛡️</div>
+        <div class="service-title">الصيانة والدعم</div>
+        <div class="service-desc">دعم فني متواصل وصيانة دورية لضمان أفضل أداء لموقعك على مدار الساعة.</div>
+        <div class="service-price">
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+  <div class="section-inner">
+    <div class="fade-up text-center">
+      <div class="section-label">أعمالنا</div>
+      <h2 class="section-title">مشاريع تتحدث عن نفسها</h2>
+      <p class="section-desc">نفخر بكل مشروع أنجزناه، كل واحد منها قصة نجاح حقيقية لعميل راضٍ.</p>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-card fade-up">
+        <div class="portfolio-img">
+          <img src="A1.png" alt="مشروع 1">
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-name">شركة محاماة </div>
+          <div class="portfolio-type">موقع إلكتروني • تصميم وبرمجة</div>
+          <div class="portfolio-tags">
+            <span class="ptag">React</span>
+            <span class="ptag">Node.js</span>
+            <span class="ptag">محاماة</span>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-card fade-up">
+        <div class="portfolio-img">
+          <img src="A2.png" alt="مشروع 2">
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-name">شركة عمار للمقاولات</div>
+          <div class="portfolio-type">موقع شركة • نظام إدارة</div>
+          <div class="portfolio-tags">
+            <span class="ptag">WordPress</span>
+            <span class="ptag">UI/UX</span>
+            <span class="ptag">لوحة تحكم</span>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-card fade-up">
+        <div class="portfolio-img">
+          <img src="A3.png" alt="مشروع 3">
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-name">واجهة لجمعية تحفيظ القران</div>
+          <div class="portfolio-type">موقع + نظام دخول • تطبيق تفاعلي</div>
+          <div class="portfolio-tags">
+            <span class="ptag">Flutter</span>
+            <span class="ptag">Firebase</span>
+            <span class="ptag">نظام دخول</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="section-inner">
+    <div class="fade-up text-center">
+      <div class="section-label">كيف نعمل</div>
+      <h2 class="section-title">من الفكرة إلى الإطلاق</h2>
+      <p class="section-desc" style="color:rgba(255,255,255,0.6);margin:0 auto">عملية واضحة ومنظمة تضمن لك نتائج استثنائية في كل مرة.</p>
+    </div>
+    <div class="steps-grid fade-up">
+      <div class="step">
+        <div class="step-num en">01</div>
+        <div class="step-icon">💬</div>
+        <div class="step-title">الاستشارة</div>
+        <div class="step-desc">نسمعك جيداً ونفهم احتياجاتك وأهدافك بدقة لنضع الخطة الصحيحة.</div>
+      </div>
+      <div class="step">
+        <div class="step-num en">02</div>
+        <div class="step-icon">🎯</div>
+        <div class="step-title">التصميم</div>
+        <div class="step-desc">نُصمم واجهة مميزة تعكس هويتك وتُبهر زوارك من أول نظرة.</div>
+      </div>
+      <div class="step">
+        <div class="step-num en">03</div>
+        <div class="step-icon">⚡</div>
+        <div class="step-title">البرمجة</div>
+        <div class="step-desc">نبني موقعك بأحدث التقنيات وأعلى معايير الجودة والأداء.</div>
+      </div>
+      <div class="step">
+        <div class="step-num en">04</div>
+        <div class="step-icon">🚀</div>
+        <div class="step-title">الإطلاق</div>
+        <div class="step-desc">نطلق مشروعك بثقة مع دعم فني مستمر لضمان نجاحه.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages" id="packages">
+  <div class="section-inner">
+    <div class="fade-up text-center">
+      <div class="section-label">الباقات</div>
+      <h2 class="section-title">باقة تناسب كل احتياج</h2>
+      <p class="section-desc">اختر الباقة التي تناسب مشروعك، وإذا احتجت شيئاً مخصصاً سنصممه لك.</p>
+    </div>
+    <div class="packages-grid fade-up">
+      <div class="pkg-card featured">
+        <div class="featured-badge">الأكثر مبيعاً</div>
+        <div class="pkg-icon">🎨</div>
+        <div class="pkg-title">باقة التصميم</div>
+        <div class="pkg-desc" style="color:rgba(255,255,255,0.5)">مثالية لتصاميم الشعارات والإعلانات السريعة والاحترافية.</div>
+        <div class="pkg-price" style="color:var(--teal-light)">60 <span style="color:rgba(255,255,255,0.4)">ر.س</span></div>
+        <div class="pkg-period" style="color:rgba(255,255,255,0.4)">للتصميم الواحد</div>
+        <div class="pkg-divider"></div>
+        <ul class="pkg-features">
+          <li class="pkg-feature">تصميم شعار (Logo) مبتكر</li>
+          <li class="pkg-feature">تصميم بوسترات إعلانية</li>
+          <li class="pkg-feature">تسليم ملفات بجودة عالية</li>
+          <li class="pkg-feature">تعديلات مرنة حتى الرضا</li>
+          <li class="pkg-feature">الإلتزام بتسليم الأعمال ضمن الوقت</li>
+        </ul>
+        <button class="pkg-btn pkg-btn-featured" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">تواصل معنا ←</button>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-icon">🌱</div>
+        <div class="pkg-title">الباقة الأساسية</div>
+        <div class="pkg-desc">مثالية للمشاريع الصغيرة والمتاجر الناشئة.</div>
+        <div class="pkg-price">2,500 <span>ر.س</span></div>
+        <div class="pkg-period">دفعة واحدة</div>
+        <div class="pkg-divider"></div>
+        <ul class="pkg-features">
+          <li class="pkg-feature">موقع حتى 5 صفحات</li>
+          <li class="pkg-feature">تصميم متجاوب لجميع الشاشات</li>
+          <li class="pkg-feature">نموذج تواصل</li>
+          <li class="pkg-feature">ربط بالسوشيال ميديا</li>
+          <li class="pkg-feature">تحسين محركات البحث (SEO)</li>
+        </ul>
+        <button class="pkg-btn pkg-btn-normal" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">تواصل معنا ←</button>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-icon">🚀</div>
+        <div class="pkg-title">الباقة المتقدمة</div>
+        <div class="pkg-desc">للأعمال المتوسطة التي تسعى للنمو السريع.</div>
+        <div class="pkg-price">8,000 <span>ر.س</span></div>
+        <div class="pkg-period">دفعة واحدة</div>
+        <div class="pkg-divider"></div>
+        <ul class="pkg-features">
+          <li class="pkg-feature">موقع + متجر إلكتروني متكامل</li>
+          <li class="pkg-feature">لوحة تحكم احترافية</li>
+          <li class="pkg-feature">نظام دفع إلكتروني</li>
+          <li class="pkg-feature">تحسين محركات البحث (SEO)</li>
+          <li class="pkg-feature">تكامل مع السوشيال ميديا</li>
+        </ul>
+        <button class="pkg-btn pkg-btn-normal" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">تواصل معنا ←</button>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-icon">💎</div>
+        <div class="pkg-title">الباقة الاحترافية</div>
+        <div class="pkg-desc">للشركات الكبيرة التي لا تقبل بأقل من التميز.</div>
+        <div class="pkg-price">20,000 <span>ر.س</span></div>
+        <div class="pkg-period">دفعة واحدة</div>
+        <div class="pkg-divider"></div>
+        <ul class="pkg-features">
+          <li class="pkg-feature">حل رقمي متكامل ومخصص</li>
+          <li class="pkg-feature">تطبيق جوال iOS + Android</li>
+          <li class="pkg-feature">نظام ERP أو CRM</li>
+          <li class="pkg-feature">استراتيجية SEO كاملة</li>
+          <li class="pkg-feature">تكامل مع أنظمة المحاسبة</li>
+        </ul>
+        <button class="pkg-btn pkg-btn-normal" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">تواصل معنا ←</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-inner">
+    <div class="fade-up text-center">
+      <div class="section-label">آراء عملاؤنا</div>
+      <h2 class="section-title">ماذا يقولون عنا</h2>
+    </div>
+    <div class="testimonials-grid fade-up">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">تعاملنا مع مِداد لتصميم متجرنا الإلكتروني والنتيجة فاقت توقعاتنا. فريق محترف ومبدع، والدعم الفني ممتاز حتى بعد الانتهاء.</div>
+        <div class="testimonial-author">
+          <div class="author-avatar av1">أح</div>
+          <div>
+            <div class="author-name">أحمد الحربي</div>
+            <div class="author-pos">صاحب متجر إلكتروني — الرياض</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">أسرع وأجود من توقعاتي. سلّموا الموقع قبل الموعد المحدد وبجودة عالية جداً. سأتعامل معهم دائماً لمشاريعي القادمة.</div>
+        <div class="testimonial-author">
+          <div class="author-avatar av2">سر</div>
+          <div>
+            <div class="author-name">سارة الرشيدي</div>
+            <div class="author-pos">مديرة تسويق — جدة</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">بنوا لنا نظاماً متكاملاً للحجوزات والمتجر. المنصة محترفة وتفهم المتطلبات بدقة. أنصح كل من يريد حضوراً رقمياً قوياً.</div>
+        <div class="testimonial-author">
+          <div class="author-avatar av3">مع</div>
+          <div>
+            <div class="author-name">محمد العتيبي</div>
+            <div class="author-pos">رائد أعمال — الدمام</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <div class="fade-up text-center">
+      <div class="section-label">تواصل معنا</div>
+      <h2 class="section-title">هل أنت جاهز لبدء مشروعك؟</h2>
+      <p class="section-desc">تحدث معنا اليوم واحصل على استشارة مجانية لمشروعك.</p>
+    </div>
+    <div class="contact-grid fade-up">
+      <div class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">الاسم الكامل</label>
+            <input type="text" class="form-input" placeholder="اسمك الكريم">
+          </div>
+          <div class="form-group">
+            <label class="form-label">رقم الجوال</label>
+            <input type="tel" class="form-input" placeholder="+966 5X XXX XXXX">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">البريد الإلكتروني</label>
+          <input type="email" class="form-input" placeholder="email@example.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">نوع الخدمة المطلوبة</label>
+          <select class="form-input" style="cursor:pointer">
+            <option value="" style="background:#0D2B45">اختر الخدمة</option>
+            <option style="background:#0D2B45">تصميم موقع</option>
+            <option style="background:#0D2B45">متجر إلكتروني</option>
+            <option style="background:#0D2B45">تطبيق جوال</option>
+            <option style="background:#0D2B45">SEO وتسويق</option>
+            <option style="background:#0D2B45">باقة كاملة</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">تفاصيل المشروع</label>
+          <textarea class="form-input" placeholder="أخبرنا عن مشروعك، ميزانيتك، والتوقيت المناسب..."></textarea>
+        </div>
+        <button class="submit-btn" onclick="handleSubmit(this)">أرسل طلبك الآن 🚀</button>
+      </div>
+      <div class="contact-info">
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div>
+            <div class="info-title">العنوان</div>
+            <div class="info-val">المملكة العربية السعودية</div>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📱</div>
+          <div>
+            <div class="info-title">الجوال</div>
+            <div class="info-val en">لايوجد حتى الآن</div>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📧</div>
+          <div>
+            <div class="info-title">البريد الإلكتروني</div>
+            <div class="info-val en">medad.lid@gmail.com</div>
+          </div>
+        </div>
+        
+        <div>
+          <div class="info-title" style="margin-bottom:12px">تابعنا</div>
+          <div class="social-links">
+            <a class="social-btn" href="#">𝕋</a>
+            <a class="social-btn" href="#">💬</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 <span>MEDAD</span> — خدمات تصميم وبرمجة مواقع. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script>
+function handleSubmit(btn) {
+  btn.textContent = '✅ تم الإرسال! سنتواصل معك قريباً';
+  btn.style.background = 'linear-gradient(135deg,#0a6e56,#1F8A8F)';
+  setTimeout(function() {
+    btn.textContent = 'أرسل طلبك الآن 🚀';
+    btn.style.background = '';
+  }, 4000);
+}
+
+var menuOpen = false;
+function toggleMenu() {
+  var menu = document.getElementById('mobile-menu');
+  menuOpen = !menuOpen;
+  menu.style.display = menuOpen ? 'block' : 'none';
+}
+function closeMobileMenu() {
+  document.getElementById('mobile-menu').style.display = 'none';
+  menuOpen = false;
+}
+
+// Scroll animations
+var observer = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) e.target.classList.add('visible');
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+document.querySelectorAll('.fade-up').forEach(function(el) { observer.observe(el); });
+
+// Smooth scroll for nav links
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    var target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>
